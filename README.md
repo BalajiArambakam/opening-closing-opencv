@@ -86,8 +86,12 @@ plt.show()
 ```
 
 ## Output
+<img width="389" height="410" alt="f942a979-bc34-447e-95f9-58a1f1c33365" src="https://github.com/user-attachments/assets/5b8edb17-3810-4dc3-a344-0ce63ccf66de" /><br>
+<img width="482" height="503" alt="6c810822-c0ec-4a0b-b7d7-e83b84518cf4" src="https://github.com/user-attachments/assets/6976ef37-259e-4e79-8469-85ea30ce9bf0" /><br>
+
 
 ### Original Image
+<img width="389" height="410" alt="d4790540-128f-4b95-8d8c-32c29e159ab9" src="https://github.com/user-attachments/assets/332d1926-e67b-4b3f-bd53-f997dffa3a31" /><br>
 
 - The input image is displayed.
 - The image serves as the source for morphological processing.
