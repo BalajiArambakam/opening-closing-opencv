@@ -54,7 +54,36 @@ Create a structuring element (kernel) of suitable size.
 Compare the original, opened, and closed images.
 
 ## Program
+```
+import cv2
+import numpy as np
+import matplotlib.pyplot as plt
 
+image = np.zeros((500, 500, 3), dtype=np.uint8)
+
+font = cv2.FONT_HERSHEY_SIMPLEX
+cv2.putText(image, 'Balaji Arambakam', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+
+kernel = np.ones((3, 3), np.uint8)
+
+plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
+plt.title("Input Image with Text")
+plt.axis('off')
+
+opened_image = cv2.morphologyEx(image, cv2.MORPH_OPEN, kernel)
+
+plt.imshow(cv2.cvtColor(opened_image, cv2.COLOR_BGR2RGB))
+plt.title("Opening Operation")
+plt.axis('off')
+
+closed_image = cv2.morphologyEx(image, cv2.MORPH_CLOSE, kernel)
+
+plt.figure(figsize=(6, 6))
+plt.imshow(cv2.cvtColor(closed_image, cv2.COLOR_BGR2RGB))
+plt.title("Closing Operation")
+plt.axis("off")
+plt.show()
+```
 
 ## Output
 
